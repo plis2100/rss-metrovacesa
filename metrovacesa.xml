@@ -7,7 +7,15 @@
     <language>es-es</language>
     <ttl>60</ttl>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/rss-metrovacesa/main/metrovacesa.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 29 Nov 2026 15:49:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:07:31 +0000</lastBuildDate>
+    <item>
+      <title>Metrovacesa finaliza la construcción de Residencial Vesta, una promoción de 32 viviendas en Oviedo</title>
+      <link>https://metrovacesa.com/metrovacesa-finaliza-la-construccion-de-residencial-vesta-una-promocion-de-32-viviendas-en-oviedo/</link>
+      <guid isPermaLink="true">https://metrovacesa.com/metrovacesa-finaliza-la-construccion-de-residencial-vesta-una-promocion-de-32-viviendas-en-oviedo/</guid>
+      <description>Noticia oficial publicada por Metrovacesa.</description>
+      <source url="https://metrovacesa.com/category/sala-de-prensa">Metrovacesa</source>
+      <pubDate>Tue, 01 Dec 2026 08:58:59 +0000</pubDate>
+    </item>
     <item>
       <title>Las Tres Chimeneas dan un paso decisivo con la aprobación de los proyectos de reparcelación y urbanización</title>
       <link>https://metrovacesa.com/las-tres-chimeneas-dan-un-paso-decisivo-con-la-aprobacion-de-los-proyectos-de-reparcelacion-y-urbanizacion/</link>
@@ -399,14 +407,6 @@
       <description>Noticia oficial publicada por Metrovacesa.</description>
       <source url="https://metrovacesa.com/category/sala-de-prensa">Metrovacesa</source>
       <pubDate>Wed, 11 Mar 2026 09:00:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Metrovacesa aterriza en Tarragona con Nou Torredembarra, su segunda promoción en la provincia</title>
-      <link>https://metrovacesa.com/metrovacesa-aterriza-en-tarragona-con-nou-torredembarra-su-segunda-promocion-en-la-provincia/</link>
-      <guid isPermaLink="true">https://metrovacesa.com/metrovacesa-aterriza-en-tarragona-con-nou-torredembarra-su-segunda-promocion-en-la-provincia/</guid>
-      <description>Noticia oficial publicada por Metrovacesa.</description>
-      <source url="https://metrovacesa.com/category/sala-de-prensa">Metrovacesa</source>
-      <pubDate>Tue, 10 Mar 2026 11:31:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
