@@ -7,7 +7,23 @@
     <language>es-es</language>
     <ttl>60</ttl>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/rss-metrovacesa/main/metrovacesa.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 15:55:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:31:20 +0000</lastBuildDate>
+    <item>
+      <title>La Estación de Getafe, caso piloto de Madrid2050, se presenta en el II Foro Urbano Internacional</title>
+      <link>https://metrovacesa.com/la-estacion-de-getafe-caso-piloto-de-madrid2050-se-presenta-en-el-ii-foro-urbano-internacional/</link>
+      <guid isPermaLink="true">https://metrovacesa.com/la-estacion-de-getafe-caso-piloto-de-madrid2050-se-presenta-en-el-ii-foro-urbano-internacional/</guid>
+      <description>Noticia oficial publicada por Metrovacesa.</description>
+      <source url="https://metrovacesa.com/category/sala-de-prensa">Metrovacesa</source>
+      <pubDate>Tue, 15 Dec 2026 12:46:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Metrovacesa impulsa el desarrollo de 561 viviendas en Granada, 368 de ellas protegidas</title>
+      <link>https://metrovacesa.com/metrovacesa-impulsa-el-desarrollo-de-561-viviendas-en-granada-368-de-ellas-protegidas/</link>
+      <guid isPermaLink="true">https://metrovacesa.com/metrovacesa-impulsa-el-desarrollo-de-561-viviendas-en-granada-368-de-ellas-protegidas/</guid>
+      <description>Noticia oficial publicada por Metrovacesa.</description>
+      <source url="https://metrovacesa.com/category/sala-de-prensa">Metrovacesa</source>
+      <pubDate>Mon, 14 Dec 2026 15:00:44 +0000</pubDate>
+    </item>
     <item>
       <title>Metrovacesa finaliza la construcción de Residencial Vesta, una promoción de 32 viviendas en Oviedo</title>
       <link>https://metrovacesa.com/metrovacesa-finaliza-la-construccion-de-residencial-vesta-una-promocion-de-32-viviendas-en-oviedo/</link>
@@ -391,22 +407,6 @@
       <description>Noticia oficial publicada por Metrovacesa.</description>
       <source url="https://metrovacesa.com/category/sala-de-prensa">Metrovacesa</source>
       <pubDate>Mon, 16 Mar 2026 15:04:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Metrovacesa llega a Murcia con Boreal</title>
-      <link>https://metrovacesa.com/metrovacesa-llega-a-murcia-con-boreal/</link>
-      <guid isPermaLink="true">https://metrovacesa.com/metrovacesa-llega-a-murcia-con-boreal/</guid>
-      <description>Noticia oficial publicada por Metrovacesa.</description>
-      <source url="https://metrovacesa.com/category/sala-de-prensa">Metrovacesa</source>
-      <pubDate>Mon, 16 Mar 2026 09:28:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Metrovacesa concluye su segundo residencial en Benicàssim</title>
-      <link>https://metrovacesa.com/metrovacesa-concluye-su-segundo-residencial-en-benicassim/</link>
-      <guid isPermaLink="true">https://metrovacesa.com/metrovacesa-concluye-su-segundo-residencial-en-benicassim/</guid>
-      <description>Noticia oficial publicada por Metrovacesa.</description>
-      <source url="https://metrovacesa.com/category/sala-de-prensa">Metrovacesa</source>
-      <pubDate>Wed, 11 Mar 2026 09:00:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
